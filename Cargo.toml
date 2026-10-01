@@ -1,0 +1,7 @@
+[package]
+name = "better-pulsemixer"
+version = "0.0.1"
+edition = "2024"
+description = "Terminal mixer for PipeWire/PulseAudio: mouse-friendly TUI, PipeWire-native routing, scriptable JSON CLI."
+
+[dependencies]

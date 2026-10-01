@@ -1,0 +1,19 @@
+stages: [validate, test]
+
+variables:
+  NIX_CONFIG: "experimental-features = nix-command flakes"
+
+default:
+  tags: [habibi-shell]
+  interruptible: true
+
+flake-check:
+  stage: validate
+  script:
+    - nix flake check --show-trace
+    - nix flake check --all-systems --no-build --show-trace
+
+check:
+  stage: test
+  script:
+    - nix develop --command bash -c "make check"

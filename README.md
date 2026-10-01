@@ -19,7 +19,8 @@ this repository is the skeleton that work grows into.
 
 ## Status
 
-Skeleton: repository. Rust scaffold and CI land next.
+Skeleton: repository, Rust scaffold, CI. Design spec: pending (board
+`better_pulsemixer`).
 
 ## Conventions
 
