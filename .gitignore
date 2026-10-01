@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+
+# Nix
+/result
+/result-*
+.direnv/
+
+# Environment
+.env
+
+# Editor / OS scratch
+*.swp
+.DS_Store
