@@ -1,7 +1,17 @@
 [package]
-name = "better-pulsemixer"
-version = "0.0.1"
+name = "bpm"
+version = "0.1.0"
 edition = "2024"
-description = "Terminal mixer for PipeWire/PulseAudio: mouse-friendly TUI, PipeWire-native routing, scriptable JSON CLI."
+rust-version = "1.89"
+description = "Keyboard-only Linux terminal audio mixer and scriptable JSON CLI for PipeWire with PulseAudio fallback."
 
 [dependencies]
+anyhow = "1"
+crossterm = "0.29"
+glob = "0.3"
+pipewire = "0.10.1"
+ratatui = "0.30.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.9"
+unicode-segmentation = "1.13"
