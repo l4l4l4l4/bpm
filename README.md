@@ -5,11 +5,11 @@ It talks to PipeWire natively via `libpipewire` and falls back to PulseAudio (`p
 
 ## Building and running
 
-With Nix flakes:
+With Nix (`npins`):
 
 ```sh
-nix run .
-nix build .
+nix-build
+./result/bin/bpm
 ```
 
 With Cargo (`pkg-config`, `clang`, and `pipewire` development headers required):
